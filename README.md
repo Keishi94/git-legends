@@ -132,3 +132,12 @@ Le site fonctionne sans serveur : vous pouvez l'ouvrir directement dans un navig
 - Annuler un commit déjà poussé sans réécrire l'historique.
 - Empêcher toute modification directe de `main` : tout doit passer par une relecture.
 - Ajouter une cinquième statistique aux cartes.
+
+
+## Notre équipe
+3SRC2, G4 : 
+- Yassir Bensalem (MAJ du README.MD)
+- Kasper SZWEDO (MAJ du index.html)
+- Bilel MANGA (MAJ du data.js)
+- Ayoub Slimani (MAJ du style.css)
+Et on à modifer des régless dans le dépôt github
