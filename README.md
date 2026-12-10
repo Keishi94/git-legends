@@ -1,5 +1,6 @@
 # Git Legends
 
+
 Chaque membre de votre équipe devient une carte à collectionner : un rôle, un pouvoir spécial, des statistiques et une rareté (Commune, Rare, Épique ou Légendaire). Les cartes sont générées à partir de vos noms, sans API externe : un même nom donne toujours la même carte.
 
 Votre mission : mettre ce site en ligne en équipe, avec Git et un déploiement entièrement automatisé, puis l'enrichir.
@@ -131,3 +132,12 @@ Le site fonctionne sans serveur : vous pouvez l'ouvrir directement dans un navig
 - Annuler un commit déjà poussé sans réécrire l'historique.
 - Empêcher toute modification directe de `main` : tout doit passer par une relecture.
 - Ajouter une cinquième statistique aux cartes.
+
+
+## Notre équipe
+3SRC2, G4 : 
+- Yassir Bensalem (MAJ du README.MD)
+- Kasper SZWEDO (MAJ du index.html)
+- Bilel MANGA (MAJ du data.js)
+- Ayoub Slimani (MAJ du style.css)
+Et on à modifer des régless dans le dépôt github
