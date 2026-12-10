@@ -1,5 +1,6 @@
 # Git Legends
 
+
 Chaque membre de votre équipe devient une carte à collectionner : un rôle, un pouvoir spécial, des statistiques et une rareté (Commune, Rare, Épique ou Légendaire). Les cartes sont générées à partir de vos noms, sans API externe : un même nom donne toujours la même carte.
 
 Votre mission : mettre ce site en ligne en équipe, avec Git et un déploiement entièrement automatisé, puis l'enrichir.
